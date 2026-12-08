@@ -352,6 +352,8 @@ a:focus-visible {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
+  transform: scale(var(--image-scale, 1));
+  transform-origin: center;
 }
 
 .image-placeholder {

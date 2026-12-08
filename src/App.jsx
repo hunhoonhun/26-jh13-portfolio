@@ -1,5 +1,7 @@
 import { profile, projects } from './data/projects.js'
 
+const screenshotVersion = '126ed77'
+
 function App() {
   const githubUrl = profile.github.replace(/\/$/, '')
 
@@ -78,12 +80,13 @@ function App() {
                       {project.image ? (
                         <img
                           className="project-image"
-                          src={`./screenshots/${project.image}`}
+                          src={`./screenshots/${project.image}?v=${screenshotVersion}`}
                           alt={`${project.title} 프로젝트 화면`}
                           width="640"
                           height="420"
                           loading="lazy"
                           decoding="async"
+                          style={{ '--image-scale': project.imageScale }}
                         />
                       ) : (
                         <div className="image-placeholder">

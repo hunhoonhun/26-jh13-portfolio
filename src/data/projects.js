@@ -6,6 +6,7 @@
 // - summary: 이 결과물이 무엇인지 한 줄
 // - learned: 이 결과물로 배운 점 한 줄 (그 주차 README 회고를 참고하세요)
 // - image:   public/screenshots/ 에 넣은 스크린샷 파일 이름 (예: 'w04-calculator.png')
+// - imageScale: 카드 이미지에서 프로젝트 화면을 확대할 배율
 
 export const profile = {
   name: '장지훈',
@@ -23,6 +24,7 @@ export const projects = [
     summary: 'Gemini로 만든 사칙연산 계산기입니다.',
     learned: 'VS Code에서 HTML·CSS·JavaScript를 나눠 다루고 계산 결과를 브라우저에서 확인하는 과정이 새롭고 신기했습니다.',
     image: 'w04-calculator.png',
+    imageScale: 2,
   },
   {
     week: 4, title: '반응형 프로필 카드', repo: '26-w04-profilecard',
@@ -33,6 +35,7 @@ export const projects = [
     summary: '프로필 소개와 SNS 링크, 다크 모드를 담은 반응형 프로필 카드입니다.',
     learned: 'VS Code에서 화면 스타일과 버튼 동작을 직접 고치며 반응형 레이아웃과 다크 모드가 코드로 이어지는 점을 배웠습니다.',
     image: 'w04-profilecard.png',
+    imageScale: 1.9,
   },
   {
     week: 5, title: '보안회사 웹사이트 (인라인 생성)', repo: '26-w05-web-inline',
@@ -43,6 +46,7 @@ export const projects = [
     summary: '서비스, 회사 소개, 문의 섹션을 갖춘 보안회사 원페이지 웹사이트입니다.',
     learned: 'VS Code 인라인 요청으로 HTML과 CSS를 조금씩 만들며 한 섹션씩 결과를 확인하는 작업 방식이 새로웠습니다.',
     image: 'w05-web-inline.png',
+    imageScale: 1,
   },
   {
     week: 5, title: '보안회사 웹사이트 (Plan 모드)', repo: '26-w05-web-plan',
@@ -53,6 +57,7 @@ export const projects = [
     summary: 'Plan 모드로 구현 순서를 세워 만든 보안회사 원페이지 웹사이트입니다.',
     learned: 'Plan에서 구현 순서를 세우고 Agent로 여러 파일을 함께 수정해 계획이 실제 코드가 되는 흐름을 배웠습니다.',
     image: 'w05-web-plan.png',
+    imageScale: 1,
   },
   {
     week: 6, title: '사과게임', repo: '26-w06-apple',
@@ -63,6 +68,7 @@ export const projects = [
     summary: '사과를 선택해 조건에 맞춰 없애는 퍼즐 게임입니다.',
     learned: 'VS Code에서 게임 규칙을 코드와 화면 동작으로 연결하고 점수와 타이머를 구현하는 과정이 신기했습니다.',
     image: 'w06-apple.png',
+    imageScale: 1.35,
   },
   {
     week: 7, title: '지뢰찾기', repo: '26-w06-minesweeper',
@@ -73,6 +79,7 @@ export const projects = [
     summary: '숫자 힌트를 이용해 지뢰 위치를 찾아내는 지뢰찾기 게임입니다.',
     learned: '난이도별 보드와 지뢰 계산, 승리·패배 조건을 나누어 구현하며 게임 로직을 정리하는 법을 배웠습니다.',
     image: 'w07-minesweeper.png',
+    imageScale: 1.3,
   },
   {
     week: 8, title: '투두리스트', repo: '26-w08-todo',
@@ -83,6 +90,7 @@ export const projects = [
     summary: '할 일을 추가하고 완료 상태를 관리하는 웹 투두리스트입니다.',
     learned: 'Bootstrap과 Tailwind로 같은 To-Do 기능을 비교하며 화면 스타일 도구가 달라도 JavaScript 로직을 재사용할 수 있음을 배웠습니다.',
     image: 'w08-todo.png',
+    imageScale: 1.1,
   },
   {
     week: 9, title: '감정 일기', repo: '26-w09-diary',
@@ -93,6 +101,7 @@ export const projects = [
     summary: '감정 기록을 작성하고 저장해 다시 확인하는 React 일기 앱입니다.',
     learned: 'React 화면과 데이터 저장을 분리하고, Supabase 환경 설정이 없을 때 상태를 안내하는 방식을 새롭게 배웠습니다.',
     image: 'w09-diary.png',
+    imageScale: 1.05,
   },
   {
     week: 10, title: '날씨·미세먼지 대시보드', repo: '26-w10-weather',
@@ -103,6 +112,7 @@ export const projects = [
     summary: 'Open-Meteo 데이터를 이용해 지역 날씨와 대기질을 확인하는 대시보드입니다.',
     learned: 'Open-Meteo API의 날씨·대기질 데이터를 화면에 연결하고 검색, 로딩, 오류 상태를 함께 다루는 방법을 배웠습니다.',
     image: 'w10-weather.png',
+    imageScale: 1.05,
   },
   {
     week: 11, title: '모바일 OTP', repo: '26-w11-mobile-otp',
@@ -113,6 +123,7 @@ export const projects = [
     summary: 'TOTP 방식으로 일회용 인증 코드를 관리하는 모바일 OTP 웹앱입니다.',
     learned: 'Web Crypto API로 학습용 TOTP와 30초 코드를 만들며 시간 기반 인증이 동작하는 원리를 배웠습니다.',
     image: 'w11-otp.png',
+    imageScale: 1.25,
   },
   {
     week: 12, title: '비밀번호 보안 도구', repo: '26-w12-password',
@@ -123,5 +134,6 @@ export const projects = [
     summary: '비밀번호 보안과 유출 여부를 확인하는 웹 보안 도구입니다.',
     learned: 'crypto.getRandomValues와 HIBP 접두사 조회를 다루며 비밀번호 생성과 유출 확인의 보안 처리 과정을 배웠습니다.',
     image: 'w12-password.png',
+    imageScale: 1.1,
   },
 ]
