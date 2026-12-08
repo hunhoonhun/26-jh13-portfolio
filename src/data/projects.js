@@ -21,7 +21,7 @@ export const projects = [
     code: 'https://github.com/hunhoonhun/calculator',
     status: '구현 및 배포 확인',
     summary: 'Gemini로 만든 사칙연산 계산기입니다.',
-    learned: 'AI 코드 확인과 GitHub Pages 배포 흐름을 복습할 수 있습니다.',
+    learned: 'VS Code에서 HTML·CSS·JavaScript를 나눠 다루고 계산 결과를 브라우저에서 확인하는 과정이 새롭고 신기했습니다.',
     image: '',
   },
   {
@@ -31,7 +31,7 @@ export const projects = [
     code: 'https://github.com/hunhoonhun/profilecard',
     status: '구현 및 배포 확인',
     summary: '프로필 소개와 SNS 링크, 다크 모드를 담은 반응형 프로필 카드입니다.',
-    learned: '반응형 프로필 화면과 테마 전환을 구성하는 방법을 정리해 보세요.',
+    learned: 'VS Code에서 화면 스타일과 버튼 동작을 직접 고치며 반응형 레이아웃과 다크 모드가 코드로 이어지는 점을 배웠습니다.',
     image: '',
   },
   {
@@ -41,7 +41,7 @@ export const projects = [
     code: 'https://github.com/hunhoonhun/26-w05-web-inline',
     status: '구현 및 배포 확인',
     summary: '서비스, 회사 소개, 문의 섹션을 갖춘 보안회사 원페이지 웹사이트입니다.',
-    learned: '과제를 완료한 뒤 인라인 생성으로 화면을 구성한 경험을 기록해 주세요.',
+    learned: 'VS Code 인라인 요청으로 HTML과 CSS를 조금씩 만들며 한 섹션씩 결과를 확인하는 작업 방식이 새로웠습니다.',
     image: '',
   },
   {
@@ -51,7 +51,7 @@ export const projects = [
     code: 'https://github.com/hunhoonhun/26-w05-web-plan',
     status: '구현 및 배포 확인',
     summary: 'Plan 모드로 구현 순서를 세워 만든 보안회사 원페이지 웹사이트입니다.',
-    learned: '과제를 완료한 뒤 Plan과 Agent를 함께 사용한 경험을 기록해 주세요.',
+    learned: 'Plan에서 구현 순서를 세우고 Agent로 여러 파일을 함께 수정해 계획이 실제 코드가 되는 흐름을 배웠습니다.',
     image: '',
   },
   {
@@ -61,7 +61,7 @@ export const projects = [
     code: 'https://github.com/hunhoonhun/jh-w06-apple',
     status: '배포 확인',
     summary: '사과를 선택해 조건에 맞춰 없애는 퍼즐 게임입니다.',
-    learned: 'PRD와 Copilot Agent로 게임을 구현한 과정을 돌아볼 수 있습니다.',
+    learned: 'VS Code에서 게임 규칙을 코드와 화면 동작으로 연결하고 점수와 타이머를 구현하는 과정이 신기했습니다.',
     image: '',
   },
   {
@@ -71,7 +71,7 @@ export const projects = [
     code: 'https://github.com/hunhoonhun/jh-w06-minesweeper',
     status: '구현 및 배포 확인',
     summary: '숫자 힌트를 이용해 지뢰 위치를 찾아내는 지뢰찾기 게임입니다.',
-    learned: 'PRD로 게임 규칙을 구체화한 경험을 직접 정리해 주세요.',
+    learned: '난이도별 보드와 지뢰 계산, 승리·패배 조건을 나누어 구현하며 게임 로직을 정리하는 법을 배웠습니다.',
     image: '',
   },
   {
@@ -81,7 +81,7 @@ export const projects = [
     code: 'https://github.com/hunhoonhun/26-w08-todo',
     status: '구현 및 배포 확인',
     summary: '할 일을 추가하고 완료 상태를 관리하는 웹 투두리스트입니다.',
-    learned: '과제를 완료한 뒤 요구사항과 Tailwind CSS 사용 경험을 기록해 주세요.',
+    learned: 'Bootstrap과 Tailwind로 같은 To-Do 기능을 비교하며 화면 스타일 도구가 달라도 JavaScript 로직을 재사용할 수 있음을 배웠습니다.',
     image: '',
   },
   {
@@ -89,9 +89,9 @@ export const projects = [
     tools: ['React', 'Supabase', 'Netlify'],
     url: 'https://hunhoonhun.github.io/26-w09-diary/',
     code: 'https://github.com/hunhoonhun/26-w09-diary',
-    status: 'Pages 배포 · Supabase 설정 필요',
+    status: 'Pages·Netlify 배포 · Supabase 설정 필요',
     summary: '감정 기록을 작성하고 저장해 다시 확인하는 React 일기 앱입니다.',
-    learned: '과제를 완료한 뒤 React와 Supabase를 연결한 경험을 기록해 주세요.',
+    learned: 'React 화면과 데이터 저장을 분리하고, Supabase 환경 설정이 없을 때 상태를 안내하는 방식을 새롭게 배웠습니다.',
     image: '',
   },
   {
@@ -99,9 +99,9 @@ export const projects = [
     tools: ['Antigravity', 'Open-Meteo API', 'React'],
     url: 'https://hunhoonhun.github.io/26-w10-weather/',
     code: 'https://github.com/hunhoonhun/26-w10-weather',
-    status: 'Pages 배포 · Netlify 미배포',
+    status: 'Pages·Netlify 배포 확인',
     summary: 'Open-Meteo 데이터를 이용해 지역 날씨와 대기질을 확인하는 대시보드입니다.',
-    learned: '과제를 완료한 뒤 외부 API 연결과 검색 동작을 구현한 경험을 기록해 주세요.',
+    learned: 'Open-Meteo API의 날씨·대기질 데이터를 화면에 연결하고 검색, 로딩, 오류 상태를 함께 다루는 방법을 배웠습니다.',
     image: '',
   },
   {
@@ -109,9 +109,9 @@ export const projects = [
     tools: ['Web Crypto API', 'React'],
     url: 'https://hunhoonhun.github.io/26-w11-mobile-otp-jh-/',
     code: 'https://github.com/hunhoonhun/26-w11-mobile-otp-jh-',
-    status: 'Pages 배포 · Netlify 미배포',
+    status: 'Pages·Netlify 배포 확인',
     summary: 'TOTP 방식으로 일회용 인증 코드를 관리하는 모바일 OTP 웹앱입니다.',
-    learned: '과제를 완료한 뒤 Web Crypto API와 OTP 원리를 학습한 내용을 기록해 주세요.',
+    learned: 'Web Crypto API로 학습용 TOTP와 30초 코드를 만들며 시간 기반 인증이 동작하는 원리를 배웠습니다.',
     image: '',
   },
   {
@@ -119,9 +119,9 @@ export const projects = [
     tools: ['Vite 직접 구성', 'Web Crypto API', 'HIBP API'],
     url: 'https://hunhoonhun.github.io/26-w12-password/',
     code: 'https://github.com/hunhoonhun/26-w12-password',
-    status: 'Pages 배포 · Netlify 미배포',
+    status: 'Pages·Netlify 배포 확인',
     summary: '비밀번호 보안과 유출 여부를 확인하는 웹 보안 도구입니다.',
-    learned: '과제를 완료한 뒤 비밀번호 보안과 외부 API 사용 경험을 기록해 주세요.',
+    learned: 'crypto.getRandomValues와 HIBP 접두사 조회를 다루며 비밀번호 생성과 유출 확인의 보안 처리 과정을 배웠습니다.',
     image: '',
   },
 ]

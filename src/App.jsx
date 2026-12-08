@@ -106,7 +106,7 @@ function App() {
 
                       <div className="learning-note">
                         <span className="learning-mark" aria-hidden="true">↳</span>
-                        <p><span className="learning-label">배운 점 초안 · </span>{project.learned || '직접 배운 점을 정리해 주세요.'}</p>
+                        <p><span className="learning-label">배운 점 · </span>{project.learned || '직접 배운 점을 정리해 주세요.'}</p>
                       </div>
 
                       {project.tools?.length > 0 && (
